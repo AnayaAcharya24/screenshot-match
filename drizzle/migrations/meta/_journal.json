@@ -8,6 +8,13 @@
       "when": 1795864136998,
       "tag": "0000_appathon_core",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795956940449,
+      "tag": "0001_site_settings_public_flag",
+      "breakpoints": true
     }
   ]
 }
